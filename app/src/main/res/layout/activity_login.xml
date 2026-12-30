@@ -5,36 +5,50 @@
     <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
         android:src="@drawable/login_bg" android:scaleType="centerCrop"/>
 
-    <!-- Activation Key Field (transparent overlay) -->
+    <!-- Activation Key Input -->
     <EditText android:id="@+id/etPassword"
-        android:layout_width="320dp" android:layout_height="54dp"
+        android:layout_width="300dp" android:layout_height="54dp"
         android:layout_gravity="center_horizontal|top"
         android:layout_marginTop="370dp"
         android:background="@android:color/transparent"
         android:inputType="textPassword"
         android:importantForAutofill="no"
-        android:textColor="#00E5FF"
-        android:textSize="16sp"
-        android:paddingStart="55dp"/>
+        android:textColor="#00E5FF" android:textSize="16sp"/>
 
-    <!-- LOGIN Button (transparent overlay) -->
-    <Button android:id="@+id/btnLogin"
-        android:layout_width="320dp" android:layout_height="58dp"
+    <!-- Device ID Text + Copy Button -->
+    <TextView android:id="@+id/tvDeviceId"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal|top"
-        android:layout_marginTop="560dp"
+        android:layout_marginTop="465dp"
+        android:text="HX-7A92-4C18-B6E1"
+        android:textColor="#FFFFFF" android:textSize="14sp"/>
+
+    <Button android:id="@+id/btnCopy"
+        android:layout_width="100dp" android:layout_height="44dp"
+        android:layout_gravity="end|top"
+        android:layout_marginTop="455dp" android:layout_marginEnd="32dp"
+        android:text="COPY" android:textSize="11sp"
+        android:textColor="#FFFFFF" android:backgroundTint="#124D7A"/>
+
+    <!-- LOGIN Button -->
+    <Button android:id="@+id/btnLogin"
+        android:layout_width="300dp" android:layout_height="54dp"
+        android:layout_gravity="center_horizontal|top"
+        android:layout_marginTop="565dp"
         android:background="@android:color/transparent"/>
 
-    <!-- CONTACT > Button (transparent overlay) -->
+    <!-- CONTACT Button -->
     <Button android:id="@+id/btnContact"
-        android:layout_width="320dp" android:layout_height="54dp"
+        android:layout_width="300dp" android:layout_height="50dp"
         android:layout_gravity="center_horizontal|top"
         android:layout_marginTop="665dp"
         android:background="@android:color/transparent"/>
 
+    <!-- Error Text -->
     <TextView android:id="@+id/tvError"
         android:layout_width="wrap_content" android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal|top"
-        android:layout_marginTop="630dp"
+        android:layout_marginTop="540dp"
         android:textColor="#FF5252" android:textSize="13sp"
         android:visibility="gone"/>
 </FrameLayout>
