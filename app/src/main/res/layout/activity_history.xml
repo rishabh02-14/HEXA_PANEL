@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#EAF4FF" android:padding="12dp">
+    <EditText android:id="@+id/etSearchHistory" android:layout_width="match_parent" android:layout_height="45dp" android:hint="Search customer / device..." android:background="#FFFFFF" android:padding="8dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+        <Button android:id="@+id/filterAll" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="All"/>
+        <Button android:id="@+id/filterActive" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="Active"/>
+        <Button android:id="@+id/filterExpired" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="Expired"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8dp">
+        <LinearLayout android:id="@+id/historyContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </ScrollView>
+</LinearLayout>

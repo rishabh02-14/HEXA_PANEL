@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#EAF4FF" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings" android:textStyle="bold" android:textSize="22sp" android:textColor="#0A3D91"/>
+    <TextView android:id="@+id/tvChangePwd" android:layout_width="match_parent" android:layout_height="50dp" android:text="Change Admin Password" android:gravity="center_vertical" android:padding="12dp" android:background="#FFFFFF" android:layout_marginTop="12dp"/>
+    <TextView android:id="@+id/tvAbout" android:layout_width="match_parent" android:layout_height="50dp" android:text="About HEXA PANEL" android:gravity="center_vertical" android:padding="12dp" android:background="#FFFFFF" android:layout_marginTop="8dp"/>
+    <TextView android:id="@+id/tvLogoutSettings" android:layout_width="match_parent" android:layout_height="50dp" android:text="Logout" android:gravity="center_vertical" android:padding="12dp" android:background="#FFFFFF" android:textColor="#DC3545" android:layout_marginTop="8dp"/>
+</LinearLayout>

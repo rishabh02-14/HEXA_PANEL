@@ -4,7 +4,7 @@
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
         android:label="HEXA PANEL"
-        android:theme="@style/Theme.AppCompat.NoActionBar">
+        android:theme="@style/AppTheme">
         <activity android:name=".LoginActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -12,5 +12,8 @@
             </intent-filter>
         </activity>
         <activity android:name=".DashboardActivity" android:exported="false"/>
+        <activity android:name=".HistoryActivity" android:exported="false"/>
+        <activity android:name=".DialogCustomizeActivity" android:exported="false"/>
+        <activity android:name=".SettingsActivity" android:exported="false"/>
     </application>
 </manifest>

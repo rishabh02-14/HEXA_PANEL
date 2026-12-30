@@ -1,62 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent" android:layout_height="match_parent">
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#EAF4FF">
 
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent"
-        android:src="@drawable/dashboard" android:scaleType="centerCrop"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="60dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
 
-    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
-        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:orientation="vertical" android:padding="24dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="12dp">
+                <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@mipmap/ic_launcher"/>
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HEXA PANEL" android:textStyle="bold" android:textSize="18sp" android:textColor="#0A3D91"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="License Management Panel" android:textSize="12sp" android:textColor="#666666"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="● ONLINE" android:textColor="#198754" android:textStyle="bold" android:background="#E6F4EA" android:padding="6dp"/>
+            </LinearLayout>
 
-            <!-- Invisible clickable fields over screenshot -->
-            <EditText android:id="@+id/etDeviceId"
-                android:layout_width="match_parent" android:layout_height="50dp"
-                android:layout_marginTop="150dp"
-                android:background="@android:color/transparent"
-                android:hint="Enter device ID..."
-                android:textColorHint="#00000000"
-                android:textColor="#0A3D91"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginBottom="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Welcome Rishabh 👋" android:textSize="22sp" android:textStyle="bold" android:textColor="#0D6EFD"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Manage your devices &amp; licenses easily" android:textColor="#555555"/>
+            </LinearLayout>
 
-            <EditText android:id="@+id/etCustomer"
-                android:layout_width="match_parent" android:layout_height="50dp"
-                android:layout_marginTop="15dp"
-                android:background="@android:color/transparent"
-                android:hint="Enter customer name..."
-                android:textColorHint="#00000000"
-                android:textColor="#0A3D91"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/cardDevices" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:padding="10dp">
+                    <TextView android:id="@+id/tvDevicesCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📱 0" android:textStyle="bold" android:textColor="#0D6EFD" android:textSize="18sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Devices" android:textSize="12sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/cardActive" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:padding="10dp">
+                    <TextView android:id="@+id/tvActiveCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="✅ 0" android:textStyle="bold" android:textColor="#198754" android:textSize="18sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Active" android:textSize="12sp"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/cardExpired" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:background="#FFFFFF" android:padding="10dp">
+                    <TextView android:id="@+id/tvExpiredCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⌛ 0" android:textStyle="bold" android:textColor="#FFC107" android:textSize="18sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Expired" android:textSize="12sp"/>
+                </LinearLayout>
+            </LinearLayout>
 
-            <Button android:id="@+id/btn1Hour"
-                android:layout_width="match_parent" android:layout_height="50dp"
-                android:layout_marginTop="80dp"
-                android:background="@android:color/transparent"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="12dp" android:layout_marginBottom="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🔑 Generate License" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#0D6EFD" android:padding="8dp" android:textSize="16sp"/>
+                <EditText android:id="@+id/etDeviceId" android:layout_width="match_parent" android:layout_height="45dp" android:hint="Enter device ID..." android:layout_marginTop="12dp" android:background="#F8F9FA" android:padding="8dp"/>
+                <EditText android:id="@+id/etCustomer" android:layout_width="match_parent" android:layout_height="45dp" android:hint="Enter customer name..." android:layout_marginTop="8dp" android:background="#F8F9FA" android:padding="8dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <Button android:id="@+id/btn1Hour" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="1 Hour"/>
+                    <Button android:id="@+id/btn1Day" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="1 Day"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <Button android:id="@+id/btn15Days" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="15 Days"/>
+                    <Button android:id="@+id/btn30Days" android:layout_width="0dp" android:layout_weight="1" android:layout_height="42dp" android:text="30 Days"/>
+                </LinearLayout>
+                <Button android:id="@+id/btnGenerate" android:layout_width="match_parent" android:layout_height="50dp" android:text="⚡ GENERATE LICENSE" android:textColor="#FFFFFF" android:backgroundTint="#0D6EFD" android:layout_marginTop="16dp"/>
+            </LinearLayout>
 
-            <Button android:id="@+id/btn1Day"
-                android:layout_width="match_parent" android:layout_height="50dp"
-                android:layout_marginTop="10dp"
-                android:background="@android:color/transparent"/>
-
-            <Button android:id="@+id/btn15Days"
-                android:layout_width="match_parent" android:layout_height="50dp"
-                android:layout_marginTop="10dp"
-                android:background="@android:color/transparent"/>
-
-            <Button android:id="@+id/btn30Days"
-                android:layout_width="match_parent" android:layout_height="50dp"
-                android:layout_marginTop="10dp"
-                android:background="@android:color/transparent"/>
-
-            <Button android:id="@+id/btnGenerate"
-                android:layout_width="match_parent" android:layout_height="60dp"
-                android:layout_marginTop="20dp"
-                android:background="@android:color/transparent"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📋 Recent Devices" android:textColor="#FFFFFF" android:background="#0D6EFD" android:padding="8dp" android:textStyle="bold"/>
+                <EditText android:id="@+id/etSearch" android:layout_width="match_parent" android:layout_height="45dp" android:hint="Search device / customer..." android:background="#F8F9FA" android:layout_marginTop="8dp" android:padding="8dp"/>
+                <LinearLayout android:id="@+id/recentContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp"/>
+            </LinearLayout>
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Logout overlay -->
-    <TextView android:id="@+id/tvLogout"
-        android:layout_width="80dp" android:layout_height="60dp"
-        android:layout_gravity="bottom|end"
-        android:layout_marginEnd="8dp" android:layout_marginBottom="8dp"
-        android:background="@android:color/transparent"/>
-</FrameLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="60dp" android:layout_alignParentBottom="true" android:orientation="horizontal" android:background="#FFFFFF" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="🏠\nHome" android:gravity="center" android:textSize="11sp" android:textColor="#0D6EFD"/>
+        <TextView android:id="@+id/navHistory" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="📄\nHistory" android:gravity="center" android:textSize="11sp"/>
+        <TextView android:id="@+id/navCenter" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="🛡️" android:gravity="center" android:textSize="24sp"/>
+        <TextView android:id="@+id/navSettings" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="⚙️\nSettings" android:gravity="center" android:textSize="11sp"/>
+        <TextView android:id="@+id/tvLogout" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="🚪\nLogout" android:gravity="center" android:textSize="11sp" android:textColor="#DC3545"/>
+    </LinearLayout>
+</RelativeLayout>
