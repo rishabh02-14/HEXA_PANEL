@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.hexa.panel">
     <application
         android:allowBackup="false"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/icon"
         android:label="HEXA PANEL"
         android:theme="@style/Theme.AppCompat.NoActionBar">
         <activity android:name=".LoginActivity" android:exported="true">
